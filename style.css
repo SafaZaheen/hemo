@@ -1,0 +1,216 @@
+:root {
+  --primary: #C62828;
+  --primary-strong: #E53935;
+  --dark: #1f1f1f;
+  --light: #F8F9FA;
+  --text: #2f2f2f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+  background: #fff;
+  line-height: 1.7;
+}
+
+section {
+  position: relative;
+}
+
+.navbar-brand {
+  font-size: 1.35rem;
+}
+
+.brand-icon {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  background: linear-gradient(135deg, var(--primary), var(--primary-strong));
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(198, 40, 40, 0.25);
+}
+
+.nav-link {
+  color: var(--dark) !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: var(--primary) !important;
+}
+
+.hero-section {
+  padding-top: 4rem;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 0.5rem 0.95rem;
+  background: rgba(229, 57, 53, 0.12);
+  color: var(--primary);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.hero-section h1 {
+  color: var(--dark);
+  line-height: 1.15;
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, var(--primary), var(--primary-strong));
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-danger:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(198, 40, 40, 0.2);
+}
+
+.btn-outline-danger {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-outline-danger:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.hero-image-card img,
+.map-placeholder {
+  width: 100%;
+  border-radius: 24px;
+  object-fit: cover;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12);
+}
+
+.hero-image-card img {
+  height: 480px;
+}
+
+.mini-card,
+.stat-card,
+.step-card,
+.info-card,
+.benefits-card,
+.dashboard-preview,
+.about-card,
+.card {
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.mini-card,
+.stat-card,
+.step-card,
+.info-card,
+.benefits-card,
+.about-card,
+.card {
+  background: white;
+}
+
+.mini-card {
+  padding: 1rem;
+}
+
+.stat-card {
+  padding: 2rem 1rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stat-card:hover,
+.step-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.09);
+}
+
+.count {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.step-card {
+  padding: 1.6rem;
+  text-align: center;
+  height: 100%;
+}
+
+.step-icon {
+  width: 60px;
+  height: 60px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(229, 57, 53, 0.16), rgba(198, 40, 40, 0.24));
+  color: var(--primary);
+  font-size: 1.4rem;
+}
+
+.sidebar {
+  background: linear-gradient(180deg, #2a0f0f, #5d1b1b);
+  color: white;
+  padding: 1.5rem;
+}
+
+.sidebar li {
+  margin-bottom: 1rem;
+  opacity: 0.9;
+}
+
+.mini-dashboard-card {
+  background: var(--light);
+  padding: 1rem;
+  border-radius: 15px;
+}
+
+.map-placeholder {
+  min-height: 180px;
+  background: linear-gradient(135deg, rgba(229, 57, 53, 0.12), rgba(255, 255, 255, 0.8));
+  border: 1px dashed rgba(198, 40, 40, 0.25);
+}
+
+footer {
+  margin-top: 2rem;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: all 0.7s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 991px) {
+  .hero-section {
+    padding-top: 2rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-image-card img {
+    height: 320px;
+  }
+
+  .dashboard-preview {
+    overflow: hidden;
+  }
+}
